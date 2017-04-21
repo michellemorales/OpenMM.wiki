@@ -1,7 +1,6 @@
 OpenMM takes as input a video (.mp4 only). To run OpenMM use the following command:
 
-`cd OpenMM/scripts/`
-`python FeatureExtract.py video.mp4`
+`python OpenMM/scripts/FeatureExtract.py video.mp4`
 
 OpenMM will output the following files:
 * video.wav
