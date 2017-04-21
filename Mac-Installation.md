@@ -21,3 +21,7 @@ In order to convert video to audio, you need to [ffmpeg](https://ffmpeg.org/down
 ## Github Submodules
 OpenMM requires two GitHub submodules to extract the full set of multimodal features: [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) and [SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet). In order to extract visual features, OpenFace is required. However, visual feature extraction isn't required to run OpenMM. OpenMM is modular and each component can be turned on and off using OpenMM's list of arguments. Unlike OpenFace, SyntaxNet is completely optional, however highly recommended given its extremely high accuracy performance for tagging and parsing.
  
+## Install
+After all the prerequisities and dependencies are installed successfully. You can install OpenMM by cloning this repo:
+
+`git clone https://github.com/michellemorales/OpenMM.git`
