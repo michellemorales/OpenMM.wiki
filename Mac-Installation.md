@@ -18,10 +18,15 @@ In order to use Covarep to extract acoustic features, you also need the 2017 Mat
 ## ffmpeg
 In order to convert video to audio, you need to [ffmpeg](https://ffmpeg.org/download.html) installed. 
 
-## Github Submodules
-OpenMM requires two GitHub submodules to extract the full set of multimodal features: [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace) and [SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet). In order to extract visual features, OpenFace is required. However, visual feature extraction isn't required to run OpenMM. OpenMM is modular and each component can be turned on and off using OpenMM's list of arguments. Unlike OpenFace, SyntaxNet is completely optional, however highly recommended given its extremely high accuracy performance for tagging and parsing.
- 
+## OpenFace
+To perform visual feature extraction OpenMM requires [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace).
+
+## Parsers
+To extract syntactic features, which are part of the linguistic analysis, [SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet) parser is required. We suggest following these [instructions](http://www.whycouch.com/2016/07/how-to-install-and-use-syntaxnet-and.html) to download. If you plan on working with German or Spanish data, make sure to also add those models to your Docker container. Here are the [instructions](https://github.com/tensorflow/models/blob/master/syntaxnet/g3doc/universal.md) for downloading the other language models. 
+
 ## Install
 After all the prerequisities and dependencies are installed successfully. You can install OpenMM by cloning this repo:
 
 `git clone https://github.com/michellemorales/OpenMM.git`
+
+## Setting up OpenMM
