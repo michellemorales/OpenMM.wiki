@@ -16,7 +16,9 @@ You can install them all at once using pip:
 In order to use Covarep to extract acoustic features, you also need the 2017 Matlab Runtime version for your machine, which is free and available to download on their [site](https://www.mathworks.com/products/compiler/mcr.html). 
 
 ## ffmpeg
-In order to convert video to audio, you need to [ffmpeg](https://ffmpeg.org/download.html) installed. 
+In order to convert video to audio, you need to [ffmpeg](https://ffmpeg.org/download.html) installed:
+
+`brew install ffmpeg`
 
 ## OpenFace
 To perform visual feature extraction OpenMM requires [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace).
